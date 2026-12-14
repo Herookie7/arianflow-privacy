@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ArianFlow: Browser Automator | ArianTech Innovations</title>
+  <meta name="description" content="Official Privacy Policy for ArianFlow: Browser Automator (in.ariantechinnovations.arianflow) by ArianTech Innovations." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #4f46e5;
+      --accent-soft: #eef2ff;
+      --code-bg: #f1f5f9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #070b14;
+        --surface: #111827;
+        --border: #1f2937;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #818cf8;
+        --accent-soft: rgba(99, 102, 241, 0.14);
+        --code-bg: #1e293b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+    }
+    @media (max-width: 600px) {
+      main { padding: 22px 18px; }
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.6rem, 3.2vw, 2.05rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      padding: 14px 16px;
+      margin: 16px 0 28px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--bg);
+      font-size: 14px;
+    }
+    .meta-grid div strong {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 28px 0 10px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 1.18rem;
+      letter-spacing: -0.01em;
+    }
+    h2:first-of-type {
+      border-top: none;
+      padding-top: 0;
+    }
+    p { margin: 0 0 12px; color: var(--text); }
+    ul { margin: 8px 0 14px; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: var(--code-bg);
+    }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    footer {
+      max-width: 780px;
+      margin: 20px auto 0;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Privacy Policy</span>
+    <h1>ArianFlow: Browser Automator</h1>
+
+    <div class="meta-grid">
+      <div><strong>Effective Date</strong>December 14, 2026</div>
+      <div><strong>Publisher / Developer</strong>ArianTech Innovations</div>
+      <div><strong>Package ID</strong><code>in.ariantechinnovations.arianflow</code></div>
+      <div><strong>Contact Email</strong><a href="mailto:contact@ariantechinnovations.in">contact@ariantechinnovations.in</a></div>
+    </div>
+
+    <h2 id="overview">1. Overview</h2>
+    <p>
+      ArianFlow ("the App") is developed by <strong>ArianTech Innovations</strong> as a privacy-first Android web browser and page automation utility.
+      <strong>We do not operate telemetry or analytics servers, do not track or profile your browsing activity, do not sell personal data, and do not include third-party advertising SDKs.</strong>
+      All browsing state, bookmarks, scripts, and credentials remain strictly on your device.
+    </p>
+
+    <h2 id="local-storage">2. Information Stored Locally on Your Device</h2>
+    <p>
+      Depending on the browser features you use, the App stores the following data strictly inside your device's private application storage
+      (<code>android:allowBackup="false"</code>, excluded from cloud backup transfers):
+    </p>
+    <ul>
+      <li><strong>Browsing History, Bookmarks &amp; Open Tabs:</strong> Stored locally on your device to restore sessions across restarts, revisit pages, and organize bookmarks. Activity inside <strong>Private Tabs</strong> uses an isolated ephemeral storage context and is never saved to browsing history or persistent tab sessions.</li>
+      <li><strong>Saved Automation Scripts &amp; Job Checkpoints:</strong> Scripts, user-supplied tabular data, and reload-resume progress checkpoints you configure are persisted locally so interrupted workflows can resume across page reloads.</li>
+      <li><strong>Saved Logins (Password Vault):</strong> When you choose to save credentials for autofill, secrets are encrypted locally on your device using Android Keystore (<code>AES/GCM/NoPadding</code>) hardware/OS-backed keys and are never transmitted to ArianTech Innovations or any third party.</li>
+      <li><strong>Browser Preferences:</strong> Chosen web search provider or custom <code>%s</code> search URL, Light/Dark/AMOLED appearance settings, per-site Privacy Shields settings, and local download history metadata.</li>
+    </ul>
+
+    <h2 id="deletion">3. Data Deletion &amp; User Control</h2>
+    <p>You remain in complete control of all data stored by the App:</p>
+    <ul>
+      <li>Clear browsing history, bookmarks, downloads, saved scripts, site settings, or saved vault credentials at any time inside the App's Hub &amp; Settings drawers.</li>
+      <li>Uninstalling ArianFlow deletes all private app storage and Keystore-encrypted local records permanently.</li>
+    </ul>
+
+    <h2 id="network">4. Direct Network Connections &amp; Third-Party Sites</h2>
+    <p>
+      When you enter a URL, submit a search query, tap a link, or download a file, ArianFlow connects directly from your device's WebView/HTTP client to the destination website or the web search provider you configured.
+      Those external websites operate independently under their own privacy policies and terms.
+    </p>
+    <p>
+      With <strong>Privacy Shields</strong> enabled, ArianFlow applies local device-side filtering for known tracking domains, third-party cookies, unsolicited pop-ups, and distracting overlays without sending browsing data to external servers.
+    </p>
+
+    <h2 id="downloads">5. Downloads &amp; External App Intents</h2>
+    <ul>
+      <li><strong>Downloads:</strong> Downloaded files are stored locally on your device only when initiated by your actions, using Android scoped storage (<code>DownloadManager</code> / <code>MediaStore</code>) and <code>FileProvider</code> solely to open downloaded files on your device.</li>
+      <li><strong>Default Browser &amp; External Schemes:</strong> If you set ArianFlow as your default browser (<code>ROLE_BROWSER</code>) or tap external app schemes (such as <code>mailto:</code>, <code>tel:</code>, <code>upi:</code>, or <code>intent://</code>), Android routes those intents directly on your device.</li>
+    </ul>
+
+    <h2 id="permissions">6. Permissions Requested</h2>
+    <p>
+      ArianFlow requests only standard network permissions (<code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>) needed to load webpages and user-initiated downloads.
+      The App does not request access to your contacts, precise location, camera, or microphone.
+    </p>
+
+    <h2 id="children">7. Children's Privacy</h2>
+    <p>
+      ArianFlow is a general-purpose web browser and automation utility intended for audiences aged 13 and older and does not knowingly collect personal information from children.
+    </p>
+
+    <h2 id="contact">8. Policy Updates &amp; Contact</h2>
+    <p>Updates to this Privacy Policy will be published with a revised effective date at this URL. For privacy questions, security inquiries, or data/app support, contact:</p>
+    <ul>
+      <li><strong>Company:</strong> ArianTech Innovations</li>
+      <li><strong>Email:</strong> <a href="mailto:contact@ariantechinnovations.in">contact@ariantechinnovations.in</a></li>
+      <li><strong>Website:</strong> <a href="https://www.ariantechinnovations.in" rel="noopener noreferrer">https://www.ariantechinnovations.in</a></li>
+    </ul>
+  </main>
+  <footer>
+    &copy; 2026 ArianTech Innovations &middot; ArianFlow: Browser Automator
+  </footer>
+</body>
+</html>
