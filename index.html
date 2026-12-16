@@ -123,7 +123,7 @@
     <h1>ArianFlow: Browser Automator</h1>
 
     <div class="meta-grid">
-      <div><strong>Effective Date</strong>December 14, 2026</div>
+      <div><strong>Effective Date</strong>December 16, 2026</div>
       <div><strong>Publisher / Developer</strong>ArianTech Innovations</div>
       <div><strong>Package ID</strong><code>in.ariantechinnovations.arianflow</code></div>
       <div><strong>Contact Email</strong><a href="mailto:contact@ariantechinnovations.in">contact@ariantechinnovations.in</a></div>
@@ -171,10 +171,14 @@
     </ul>
 
     <h2 id="permissions">6. Permissions Requested</h2>
-    <p>
-      ArianFlow requests only standard network permissions (<code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>) needed to load webpages and user-initiated downloads.
-      The App does not request access to your contacts, precise location, camera, or microphone.
-    </p>
+    <ul>
+      <li><strong>Network (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Required to load webpages and execute user-initiated downloads directly on your device.</li>
+      <li>
+        <strong>Optional Website Capabilities (<code>RECORD_AUDIO</code>, <code>MODIFY_AUDIO_SETTINGS</code>, <code>CAMERA</code>, <code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>):</strong>
+        Requested <strong>only on demand</strong> when a website you actively visit invokes voice/microphone input, camera capture/upload, or geolocation—and only after you approve both an in-app per-site confirmation dialog and the Android system permission prompt. Media streams and location readings flow directly in Chromium WebView to that website; ArianTech Innovations never records, collects, stores, or receives audio, video, images, or location data, and the App does not access contacts or background location.
+      </li>
+    </ul>
+    <p>All hardware features for camera, microphone, and location are declared optional (<code>android:required="false"</code>).</p>
 
     <h2 id="children">7. Children's Privacy</h2>
     <p>
